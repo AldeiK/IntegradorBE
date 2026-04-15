@@ -1,0 +1,26 @@
+[
+  {
+    "username": "admin_manubu",
+    "name": "Administrador General",
+    "email": "admin@manubu.com",
+    "password": "Admin12345*",
+    "role": "admin",
+    "is_active": true
+  },
+  {
+    "username": "profe_ana",
+    "name": "Ana Gómez",
+    "email": "ana@manubu.com",
+    "password": "Teacher123*",
+    "role": "teacher",
+    "is_active": true
+  },
+  {
+    "username": "alumno_luis",
+    "name": "Luis Pérez",
+    "email": "luis@manubu.com",
+    "password": "Student123*",
+    "role": "student",
+    "is_active": true
+  }
+]

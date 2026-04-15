@@ -1,0 +1,9 @@
+[
+  {
+    "codigo_acceso": "MAT-PK-2026",
+    "titulo": "Matemáticas Iniciales",
+    "descripcion": "Curso introductorio con actividades del proyecto integrador.",
+    "profesor_username": "profe_ana",
+    "student_usernames": ["alumno_luis"]
+  }
+]
